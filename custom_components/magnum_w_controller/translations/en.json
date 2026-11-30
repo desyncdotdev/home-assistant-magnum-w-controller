@@ -37,5 +37,21 @@
         "name": "Signal"
       }
     }
+  },
+  "issues": {
+    "semantic_versioning": {
+      "title": "Magnum W Controller has new version numbers",
+      "fix_flow": {
+        "step": {
+          "confirm": {
+            "title": "Install Magnum W Controller {version}",
+            "description": "Magnum W Controller now numbers its releases 1.0.0, 1.1.0 and so on, instead of after their date. Because {version} is a lower number than the installed version, it is not offered as an update.\n\nSubmit to install {version}, then restart Home Assistant. From then on, you get updates as usual."
+          }
+        },
+        "abort": {
+          "install_failed": "Could not install {version}. Open Magnum W Controller in the Marketplace and choose Install another version, or open it in HACS and choose Redownload. Select {version}, then restart Home Assistant."
+        }
+      }
+    }
   }
 }
