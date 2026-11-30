@@ -1,5 +1,13 @@
 # Changelog
 
+## [2026.12.1](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/compare/2026.12.0...2026.12.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* offer the move to semantic versions in the Marketplace too ([#154](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/154)) ([7674e67](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/7674e67e82c56fa5d1cc45df86721831bb51abf7))
+* require Home Assistant 2026.3, the first version that loads the bundled brand images ([#140](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/140)) ([7209440](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/72094406f33115f12f6ceb33aa24128a60da9a76))
+
 ## [2026.12.0](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/compare/2026.8.2...2026.12.0) (2026-11-14)
 
 
