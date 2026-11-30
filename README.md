@@ -35,20 +35,33 @@ If you find this integration useful, you can support my work:
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace (recommended)
 
-1. Add this repository to HACS as a custom repository (category: *Integration*).
-2. Search for **Magnum W Controller** and install it.
-3. Restart Home Assistant.
+HACS is now called the Marketplace and is built into Home Assistant 2026.11 and
+newer. On an older version, use [HACS](https://hacs.xyz) instead. The button
+below works for both.
+
+[![Open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=desyncdotdev&repository=home-assistant-magnum-w-controller&category=integration)
+
+1. Click the button, or go to **Settings → Marketplace** (or open HACS) and
+   search for **Magnum W Controller**.
+2. Install it, then restart Home Assistant if asked.
 
 ### Version numbers
 
-Releases up to 2026.12.0 were numbered after their date; from 1.0.0 on they
-follow [semantic versioning](https://semver.org). HACS takes 1.0.0 for an older
-version than 2026.12.0, so 2026.12.0 shows a Repairs issue (**Settings →
-Repairs**) that downloads 1.0.0 with HACS. On an older release, open
-**Magnum W Controller** in HACS, choose **Redownload** and select the latest
-version. After that, HACS offers new releases as usual.
+Releases up to 2026.12.1 were numbered after their date; from 1.0.0 on they
+follow [semantic versioning](https://semver.org). Because 1.0.0 is a lower number
+than 2026.12.1, it is not offered as an update. You need to switch once:
+
+- **Marketplace:** if you have 2026.12.1, follow the repair under **Settings →
+  System → Repairs**. On an older release, open **Magnum W Controller**, choose
+  **Install another version** from the three-dot menu and select the latest 1.x
+  version.
+- **HACS:** if you have 2026.12.0 or 2026.12.1, follow the repair under
+  **Settings → System → Repairs**. On an older release, open **Magnum W
+  Controller**, choose **Redownload** and select the latest 1.x version.
+
+Restart Home Assistant afterwards. From then on, you get updates as usual.
 
 ### Manual
 
