@@ -37,9 +37,8 @@ If you find this integration useful, you can support my work:
 
 ### Marketplace (recommended)
 
-HACS is now called the Marketplace and is built into Home Assistant 2026.11 and
-newer. On an older version, use [HACS](https://hacs.xyz) instead. The button
-below works for both.
+Use the Marketplace on Home Assistant 2026.11 and newer, or
+[HACS](https://hacs.xyz) on older versions. The button works for both.
 
 [![Open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=desyncdotdev&repository=home-assistant-magnum-w-controller&category=integration)
 
