@@ -27,8 +27,7 @@ from .const import DOMAIN
 if TYPE_CHECKING:
     from homeassistant.core import HomeAssistant
 
-# The Marketplace took over HACS's update entities in Home Assistant 2026.11,
-# older versions still use HACS.
+# Home Assistant 2026.11 and newer use the Marketplace, older versions use HACS.
 STORE_DOMAINS = ("marketplace", "hacs")
 
 # Both give their update entity for a repository the repository's GitHub ID as
@@ -82,7 +81,6 @@ def async_setup_version_migration(hass: HomeAssistant, version: str | None) -> N
         )
 
     # The entity may be set up after this integration, and learns of new
-    # releases while Home Assistant runs, so watch it from now on. Its ID stays
-    # the same when the Marketplace takes it over from HACS.
+    # releases while Home Assistant runs, so watch it from now on.
     async_track_state_change_event(hass, entity_id, _async_check)
     _async_check()
