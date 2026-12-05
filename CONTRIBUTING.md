@@ -22,11 +22,13 @@ Pull requests are the best way to propose changes to the codebase.
 ## Releases
 
 [release-please](https://github.com/googleapis/release-please) picks the next
-version and writes the changelog from the commit titles on `main`, so pull
-request titles follow [Conventional Commits](https://www.conventionalcommits.org)
-(`feat: ...`, `fix(climate): ...`, `feat!: ...` for a breaking change). It
-keeps a release pull request open; merging it publishes the release, with the
-zip HACS downloads.
+version from the commit titles on `main`, so pull request titles follow
+[Conventional Commits](https://www.conventionalcommits.org) (`feat: ...`,
+`fix(climate): ...`, `feat!: ...` for a breaking change). The release notes list
+each merged pull request by its title, under the heading for its
+type (`release-please-config.json`, the same in every desyncdotdev repository). It keeps a release
+pull request open; merging it publishes the release, with the zip HACS
+downloads.
 
 ## Any contributions you make will be under the MIT Software License
 
