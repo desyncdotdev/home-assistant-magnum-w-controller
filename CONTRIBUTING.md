@@ -25,8 +25,8 @@ Pull requests are the best way to propose changes to the codebase.
 version from the commit titles on `main`, so pull request titles follow
 [Conventional Commits](https://www.conventionalcommits.org) (`feat: ...`,
 `fix(climate): ...`, `feat!: ...` for a breaking change). The release notes list
-each merged pull request by its title and who made it, under a heading for the
-kind of change its title says it is (`.github/release.yml`). It keeps a release
+each merged pull request by its title, under a plain-English heading for its
+type (`changelog-sections` in `release-please-config.json`). It keeps a release
 pull request open; merging it publishes the release, with the zip HACS
 downloads.
 

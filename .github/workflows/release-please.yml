@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   release-please:
-    uses: desyncdotdev/shared/.github/workflows/release-please.yml@30a491ed2f4b1a35e32aa89c5d0e4a37721cc56d # main
+    uses: desyncdotdev/shared/.github/workflows/release-please.yml@fb89aa15400e76753ae2dc7a3b9dfdc965b33673 # main
     secrets:
       BOT_PRIVATE_KEY: ${{ secrets.BOT_PRIVATE_KEY }}
     permissions: {} # the shared workflow uses the desyncdotdev app's token
