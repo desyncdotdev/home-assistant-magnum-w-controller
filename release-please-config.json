@@ -3,6 +3,7 @@
   "packages": {
     ".": {
       "release-type": "simple",
+      "changelog-type": "github",
       "include-v-in-tag": false,
       "release-as": "1.0.0",
       "extra-files": [

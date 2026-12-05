@@ -1,0 +1,33 @@
+# The headings of the release notes, which GitHub writes for release-please (changelog-type github
+# in release-please-config.json). The shared release-please workflow (desyncdotdev/shared) gives
+# each merged pull request one of these labels, from its title. Release pull requests are left out.
+changelog:
+  exclude:
+    labels:
+      - "autorelease: pending"
+      - "autorelease: tagged"
+  categories:
+    - title: ⚠️ Breaking changes
+      labels:
+        - breaking change
+    - title: ✨ New features
+      labels:
+        - feature
+    - title: 🐛 Bug fixes
+      labels:
+        - bug fix
+    - title: ⚡ Faster
+      labels:
+        - performance
+    - title: ↩️ Undone
+      labels:
+        - revert
+    - title: 📖 Documentation
+      labels:
+        - documentation
+    - title: 📦 Dependency updates
+      labels:
+        - dependencies
+    - title: 🧹 Behind the scenes
+      labels:
+        - "*"
