@@ -26,7 +26,7 @@ version from the commit titles on `main`, so pull request titles follow
 [Conventional Commits](https://www.conventionalcommits.org) (`feat: ...`,
 `fix(climate): ...`, `feat!: ...` for a breaking change). The release notes list
 each merged pull request by its title, under the heading for its
-type (`release-please-config.json`, the same in every desyncdotdev repository). It keeps a release
+type (`.github/release-please-config.json`, the same in every desyncdotdev repository). It keeps a release
 pull request open; merging it publishes the release, with the zip HACS
 downloads.
 
@@ -34,10 +34,10 @@ downloads.
 
 In short, when you submit code changes, your submissions are understood to be under the same [MIT License](http://choosealicense.com/licenses/mit/) that covers the project. Feel free to contact the maintainers if that's a concern.
 
-## Report bugs using Github's [issues](../../issues)
+## Report bugs using Github's [issues](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues)
 
 GitHub issues are used to track public bugs.
-Report a bug by [opening a new issue](../../issues/new/choose); it's that easy!
+Report a bug by [opening a new issue](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/new/choose); it's that easy!
 
 ## Write bug reports with detail, background, and sample code
 
@@ -64,7 +64,7 @@ This custom component is based on [integration_blueprint template](https://githu
 It comes with development environment in a container, easy to launch
 if you use Visual Studio Code. With this container you will have a stand alone
 Home Assistant instance running and already configured with the included
-[`configuration.yaml`](./config/configuration.yaml)
+[`configuration.yaml`](../config/configuration.yaml)
 file.
 
 ## License
