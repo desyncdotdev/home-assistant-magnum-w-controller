@@ -1,5 +1,47 @@
 # Changelog
 
+## [1.0.0](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/compare/2026.12.1...1.0.0) (2026-12-19)
+
+
+### ✨ Features
+
+* switch to semantic version numbers ([#157](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/157)) ([c3a0a85](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/c3a0a85a20fe7bd3053d2e8bf752b0903f15eade))
+
+
+### 📦 Dependencies
+
+* update dependency pytest-homeassistant to v2026.12.1 ([#167](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/167)) ([54d9a3f](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/54d9a3f974dbc2cb1804f9acf3a25fe0ee8d8802))
+* update dependency pytest-homeassistant to v2026.12.2 ([#170](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/170)) ([afffb0f](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/afffb0fc5e4b205fe439e0bc6c7caf6a2f57af4b))
+* update dependency ruff to v0.17.7 ([#176](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/176)) ([c0df928](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/c0df92871343b3a65a40e0e49fbfd9a6b09eecc7))
+* update dependency uv to v0.13.13 ([#168](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/168)) ([e063504](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/e06350472e6dc6175a11a4386ec6e85fbf54fe21))
+* update dependency uv to v0.13.14 ([#177](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/177)) ([83ea499](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/83ea499fae1665c512c8f2b03044b0242ecae89a))
+* update dependency uv to v0.13.15 ([#179](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/179)) ([0bad40e](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/0bad40e0269b701d2c16b7c14a9e03f4021a46f5))
+* update github actions ([#165](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/165)) ([39843ee](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/39843ee39a8b42cb65ef653802871ad350fe423e))
+* update googleapis/release-please-action action to v5.0.1 ([#173](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/173)) ([a236595](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/a23659516c4da332fbdb3b36ac0098d4022910ff))
+* update googleapis/release-please-action action to v5.0.2 ([#174](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/174)) ([602abe4](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/602abe4e518046b502bb8f70bf0e94d51d31cc0c))
+* update jdx/mise-action action to v5.6.0 ([#172](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/172)) ([0d575df](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/0d575dfb00e0008ad7bd9f005752d4573ecc8809))
+
+
+### 🏗️ Build
+
+* keep Python on 3.14 and automerge pytest-homeassistant ([#169](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/169)) ([6989d7a](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/6989d7af1e964f218928f0682217a3d6f4dea3ba))
+
+
+### 🤖 CI
+
+* check the workflows with arbitre ([#178](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/178)) ([5779c2a](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/5779c2a5ab806d429e37176383b0ffd2070e5b4f))
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.4 ([#159](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/159)) ([48d8ff8](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/48d8ff82ec51d741cc903d8b66d2f7aa782379fc))
+* give the release notes the shared headings and accept deps titles ([#163](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/163)) ([060a27e](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/060a27efca662640c73171fc17d4bf9ff782be83))
+* open release PRs as the desyncdotdev app ([#162](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/162)) ([3784e6d](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/3784e6d0e467d7bf0fdfb8c3f0a9dde1150915a1))
+* run the tests on ubuntu-latest ([#166](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/166)) ([7ee562e](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/7ee562ef73fc346519ea9d66b99ffaee0287d920))
+
+
+### 🧹 Chores
+
+* **deps:** update dependency pytest-homeassistant to v2026.12.0 ([#161](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/161)) ([ac0e8b5](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/ac0e8b5f7bf06285ecb2066b9409b9d5a1a7fa07))
+* **deps:** update dependency uv to v0.13.10 ([#160](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/160)) ([42e6f4d](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/42e6f4d7b99ea71483e5f18e6d3b8fb73d9b0dea))
+* move repository config into .github ([#171](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/issues/171)) ([b8c98e6](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/commit/b8c98e65a40150c7d3a215d7a1e44ea04b141b55))
+
 ## [2026.12.1](https://github.com/desyncdotdev/home-assistant-magnum-w-controller/compare/2026.12.0...2026.12.1) (2026-11-30)
 
 
