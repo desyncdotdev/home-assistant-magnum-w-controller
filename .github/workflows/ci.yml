@@ -16,7 +16,6 @@ concurrency:
 
 jobs:
   test:
-    # Not ubuntu-slim: one CPU in a container on a shared host, at times four or five times slower
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -28,7 +27,6 @@ jobs:
       - run: mise run test
 
   hassfest:
-    # Docker-based action; ubuntu-slim has no Docker
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -38,7 +36,6 @@ jobs:
       - uses: home-assistant/actions/hassfest@9e9565e68f5a70d874202871f4c4064d23814235 # master
 
   hacs:
-    # Docker-based action; ubuntu-slim has no Docker
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -47,7 +44,7 @@ jobs:
           category: integration
 
   arbitre:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
