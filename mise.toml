@@ -1,6 +1,6 @@
 [tools]
 python = "3.14"
-uv = "0.13.17"
+uv = "0.14.0"
 
 [env]
 _.python.venv = { path = ".venv", create = true }
