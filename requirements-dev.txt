@@ -5,4 +5,4 @@ ruff==0.17.8
 # do not pin homeassistant separately: the two would have to match exactly.
 # The bluetooth extra pins habluetooth and the other bluetooth packages to the
 # versions Home Assistant uses; without it they resolve to the newest release.
-pytest-homeassistant[bluetooth]==2026.12.3
+pytest-homeassistant[bluetooth]==2026.12.4
